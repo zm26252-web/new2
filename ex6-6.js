@@ -5,4 +5,4 @@ function sayhello66() {
 function someone(x) {
   who66 = x;
 }
-sayhello66();
+
